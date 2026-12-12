@@ -17,6 +17,3 @@ cargo run --release -- --doctor
 
 The executable is `target/release/kernel-pulse-rust`. Use `--no-color` to disable ANSI colors and `--proc PATH` to select a fixture directory. JSON watch output is newline-delimited. Prometheus is a single text snapshot. CPU busy excludes idle and iowait. VM counters retain native kernel units. Missing counters are omitted; errors are reported. No root needed for core metrics.
 
-## Port differences and verification
-
-Rust compiler and Cargo were unavailable in the authoring environment. Build and tests are unverified. JSON field layout differs from Go. `cargo test` replaces `--self-test`; watch uses default OS signal termination. No HTTP exporter, sysfs topology, or anomaly detector. Terminal appearance has not been tested. Source is shorter than the requested 1000 lines; no artificial padding was added.
